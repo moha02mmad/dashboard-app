@@ -1,0 +1,28 @@
+.NavBar {
+  /* margin-right: 10px; */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 60px;
+}
+
+.BackIcon {
+  background: none;
+  border: none;
+}
+
+.Nav-right {
+  display: flex;
+  justify-content: space-between;
+  height: 17px;
+  align-items: center;
+}
+
+.search-input {
+  margin-right: 20px;
+  border-radius: 5px;
+  color: #e5e5e5;
+  height: 30px;
+}

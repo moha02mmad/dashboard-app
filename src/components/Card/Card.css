@@ -1,0 +1,33 @@
+.card {
+  /* background-color: rgb(190, 218, 218); */
+  display: flex;
+  margin: 10px;
+  width: 100%;
+  justify-content: space-between;
+  padding: 10px;
+  font-size: 25px;
+}
+
+.leftcard {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.rightcard {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+}
+
+.linearcard {
+  background: linear-gradient(135deg, #feaf00, #f8d442);
+}
+
+.firstCard {
+  background-color: #f0f9ff;
+}
+
+.secondCard {
+  background-color: #fef6fb;
+}

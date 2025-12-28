@@ -1,0 +1,73 @@
+.students-page {
+  display: flex;
+  height: 100%;
+  overflow: hidden;
+  font-family: Montserrat;
+}
+
+.leftside {
+  /* flex: 1; */
+  height: 100vh;
+}
+
+.rightside {
+  /* width: 75%; */
+  flex: 3;
+  height: 100vh;
+  padding-left: 20px;
+  padding-top: 20px;
+  margin-right: 20px;
+  /* background-color: #acacac; */
+}
+
+.secondNav {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  height: 50px;
+}
+
+.secondNav-right {
+  display: flex;
+}
+
+.add-new-button {
+  background-color: #feaf00;
+  color: #ffffff;
+  padding: 15px;
+  border-radius: 5px;
+  border-color: #feaf00;
+}
+
+.users-table {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  align-content: center;
+  justify-content: center;
+
+  word-break: break-word;
+}
+
+table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+}
+
+.Userphoto {
+  height: 50px;
+}

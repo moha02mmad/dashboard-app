@@ -1,0 +1,90 @@
+.Bar {
+  background-color: #f2eae1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 260px;
+  padding: 10px;
+  font-family: Montserrat;
+  font-size: 20px;
+}
+
+.login-Box-header {
+  font-weight: bold;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.headerSpan {
+  display: flex;
+  border-left: 5px #feaf00;
+  justify-content: center;
+}
+
+.SideHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+}
+
+.SideHeader h5 {
+  margin: 10px 0 5px;
+}
+
+.name {
+  margin: 0;
+  color: #feaf00;
+  font-size: 20px;
+}
+
+.Buttonsfather {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.firstButtons {
+  flex: 1;
+  align-items: start;
+}
+
+.secondButtons {
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.Buttonsfather button,
+.Buttonsfather a {
+  font-size: 17px;
+  background: none;
+  border: none;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+  cursor: pointer;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+  border-radius: 3px;
+}
+
+.Buttonsfather .active-button {
+  background-color: #feaf00;
+  color: #000;
+}
+
+.icon {
+  font-size: 18px;
+}
