@@ -20,6 +20,7 @@ export default function Dashboard() {
   const studentsCount = data.filter((item) => item.role === "student").length;
   const teachersCount = data.filter((item) => item.role === "teacher").length;
   const usersCount = data.length;
+
   return (
     <div className="dashboard-page">
       <div className="left-side">

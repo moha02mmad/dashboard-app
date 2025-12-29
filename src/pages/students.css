@@ -3,21 +3,20 @@
   height: 100%;
   overflow: hidden;
   font-family: Montserrat;
+  margin-right: 20px;
 }
 
 .leftside {
-  /* flex: 1; */
+  flex: 1;
   height: 100vh;
 }
 
 .rightside {
-  /* width: 75%; */
   flex: 3;
   height: 100vh;
   padding-left: 20px;
   padding-top: 20px;
-  margin-right: 20px;
-  /* background-color: #acacac; */
+  /* margin-right: 20px; */
 }
 
 .secondNav {
@@ -27,6 +26,7 @@
   align-items: center;
   padding: 10px;
   height: 50px;
+  border-bottom: 1px solid #e5e5e5;
 }
 
 .secondNav-right {
@@ -48,8 +48,9 @@
 
 .actions {
   display: flex;
-  gap: 10px;
+  gap: 20px;
   justify-content: flex-end;
+  align-items: center;
 }
 
 th,
@@ -58,8 +59,13 @@ td {
   text-align: left;
   align-content: center;
   justify-content: center;
-
   word-break: break-word;
+}
+
+th {
+  color: #acacac;
+  font-weight: 600;
+  font-size: 12px;
 }
 
 table {

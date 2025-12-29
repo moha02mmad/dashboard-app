@@ -1,7 +1,7 @@
 import "./modal.css";
 import { useState, useEffect } from "react";
 
-export default function EditModal({ onClose, onSuccess, student }) {
+export default function EditModal({ onClose, student }) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [phone, setPhone] = useState("");
@@ -18,11 +18,10 @@ export default function EditModal({ onClose, onSuccess, student }) {
     }
   }, [student]);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
 
     const updatedStudent = {
-      ...student,
       name,
       email,
       phone,
@@ -30,16 +29,17 @@ export default function EditModal({ onClose, onSuccess, student }) {
       role,
     };
 
-    fetch(`http://localhost:5000/students/${student.id}`, {
-      method: "PUT",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(updatedStudent),
-    })
-      .then((res) => res.json())
-      .then((updated) => {
-        onSuccess(updated);
-        onClose();
+    try {
+      await fetch(`http://localhost:5000/students/${student.id}`, {
+        method: "PUT",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(updatedStudent),
       });
+
+      onClose();
+    } catch (error) {
+      console.error("Failed to update student:", error);
+    }
   };
 
   return (
@@ -91,9 +91,6 @@ export default function EditModal({ onClose, onSuccess, student }) {
           </select>
 
           <div className="modal-actions">
-            <button type="button" onClick={onClose}>
-              Cancel
-            </button>
             <button type="submit" className="signin-btn">
               Save Changes
             </button>
